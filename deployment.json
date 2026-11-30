@@ -1,0 +1,22 @@
+{
+  "github": {
+    "url": "https://elhisse-clprepas.github.io/atelier-web-module05-ln-ia/"
+  },
+  "cpanel": {
+    "url": "https://clprepas.com/atelier-WEB-M05-LN-IA/"
+  },
+  "cachePrefix": "lnia-atelier-web-",
+  "publish": [
+    "index.html",
+    "seance-20.html",
+    "offline.html",
+    "manifest.webmanifest",
+    "assets",
+    "css",
+    "js",
+    "data",
+    "laboratoire-seance-19-v2",
+    "supports",
+    "preuve-20-paquet-deployable.md"
+  ]
+}
