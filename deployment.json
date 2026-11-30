@@ -16,7 +16,13 @@
     "js",
     "data",
     "laboratoire-seance-19-v2",
-    "supports",
-    "preuve-20-paquet-deployable.md"
+    "preuve-20-paquet-deployable.md",
+    "supports/seance-20/guide/index.html",
+    "supports/seance-20/presentation/index.html",
+    "supports/seance-20/INSTRUCTIONS-ATELIER-S20.md",
+    "supports/seance-20/PROMPT-MAITRE-PRODUCTION-S20.md",
+    "supports/seance-20/AGENTS.md",
+    "supports/seance-20/guide-concepts-web-pwa.pdf",
+    "supports/seance-20/presentation-S20.pdf"
   ]
 }

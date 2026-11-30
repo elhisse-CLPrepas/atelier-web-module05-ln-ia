@@ -7,7 +7,7 @@ const target=process.argv.includes('--cpanel')?'cpanel':'github';
 const publicUrl=config[target]?.url || '';
 if(publicUrl && !/^https:\/\//.test(publicUrl)) throw Error('URL HTTPS requise');
 await rm(out,{recursive:true,force:true}); await mkdir(out,{recursive:true});
-for(const name of config.publish) await cp(path.join(root,name),path.join(out,name),{recursive:true});
+for(const name of config.publish){await mkdir(path.dirname(path.join(out,name)),{recursive:true});await cp(path.join(root,name),path.join(out,name),{recursive:true});}
 let html=await readFile(path.join(out,'index.html'),'utf8');
 if(publicUrl){const base=publicUrl.replace(/\/?$/,'/');html=html.replace('</head>',`<link rel="canonical" href="${base}"><meta property="og:url" content="${base}"><meta property="og:image" content="${base}assets/og-cover.png"></head>`);}
 await writeFile(path.join(out,'index.html'),html);
