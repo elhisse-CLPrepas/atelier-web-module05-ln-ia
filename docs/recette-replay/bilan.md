@@ -1,6 +1,6 @@
 # Replay S19 et affiches S19/S20 — recette locale
 
-Date : 30 novembre 2026. Projet : `app-module-05`, branche `main`. Destination de référence : dépôt `elhisse-CLPrepas/atelier-web-module05-ln-ia`. Aucun transfert ou déploiement exécuté pour cette demande.
+Date : 30 novembre 2026. Projet : `app-module-05`, branche `main`. Destination : dépôt `elhisse-CLPrepas/atelier-web-module05-ln-ia`. Après les essais locaux, publication autorisée puis exécutée : voir la [preuve de déploiement](../preuve-deploiement-pages-S20.md).
 
 ## Production
 
@@ -20,6 +20,6 @@ Les premiers essais ont détecté la navigation S20 masquée sur mobile : correc
 
 ## Limites et reprise
 
-La lecture du replay et ses droits Drive sont NON TESTÉS : l’environnement automatisé n’a pas permis de charger la vidéo distante. Vérifier avec le compte du lecteur. Aucun succès hors connexion, installation PWA, contrôle public ou validation pédagogique n’est déduit de ces essais.
+La lecture du replay et ses droits Drive sont NON TESTÉS : vérifier avec le compte du lecteur. Aucun succès hors connexion, installation PWA ou validation pédagogique n’est déduit de ces essais. La recette publique a été exécutée séparément : [résultats publics](public/resultats.json), [contrôles HTTP](controle-public.json).
 
 Pour rejouer : démarrer le serveur, puis `node tools/check-links-ui.mjs CHEMIN/playwright-core/index.mjs`. Le module Playwright doit déjà être installé. Les preuves des essais lecteurs restent à recueillir. Avant toute publication ultérieure, relire les différences puis suivre `DEPLOIEMENT.md`.

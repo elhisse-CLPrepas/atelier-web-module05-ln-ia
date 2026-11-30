@@ -3,6 +3,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 // Usage : node tools/check-links-ui.mjs CHEMIN/playwright-core/index.mjs [URL]
 const { chromium } = await import(pathToFileURL(process.argv[2]).href);
 const base=process.argv[3] || 'http://127.0.0.1:8091/';
+const reportDir=process.argv[4] || 'docs/recette-replay';
 const browser=await chromium.launch({channel:'chrome',headless:true});
 const context=await browser.newContext({permissions:['clipboard-read','clipboard-write']});
 const page=await context.newPage();
@@ -38,9 +39,9 @@ try {
  check('Affichage mobile sans débordement',await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Largeur 390 px');
  await page.emulateMedia({reducedMotion:'reduce'});
  check('Animation désactivée si demandée',await page.locator('.replay-cover').evaluate(e=>getComputedStyle(e).animationName)==='none','prefers-reduced-motion: reduce');
- await mkdir('docs/recette-replay',{recursive:true});
- await page.goto(base);await page.waitForSelector('#sessionsGrid .card');await page.screenshot({path:'docs/recette-replay/mobile.png',fullPage:true});
- await page.setViewportSize({width:1440,height:1000});await page.screenshot({path:'docs/recette-replay/desktop.png',fullPage:true});
+ await mkdir(reportDir,{recursive:true});
+ await page.goto(base);await page.waitForSelector('#sessionsGrid .card');await page.screenshot({path:reportDir+'/mobile.png',fullPage:true});
+ await page.setViewportSize({width:1440,height:1000});await page.screenshot({path:reportDir+'/desktop.png',fullPage:true});
  await page.getByRole('link',{name:'Ouvrir la séance S20',exact:true}).click();
  check('Bouton S20',new URL(page.url()).pathname.endsWith('/seance-20.html'),'Navigation réelle vers S20');
  await page.setViewportSize({width:390,height:844});
@@ -51,8 +52,8 @@ try {
  check('Laboratoire S19',await page.locator('#resources-grid .card').count()>0,'Ressources JSON affichées');
  check('Console JavaScript',errors.length===0,errors);
 } finally {
- await browser.close();await mkdir('docs/recette-replay',{recursive:true});
- await writeFile('docs/recette-replay/resultats.json',JSON.stringify({date:new Date().toISOString(),base,results,limits:['Accès et lecture de la vidéo Drive à vérifier avec les droits du lecteur.','Installation PWA, hors connexion et publication publique non testés.']},null,2));
+ await browser.close();await mkdir(reportDir,{recursive:true});
+ await writeFile(reportDir+'/resultats.json',JSON.stringify({date:new Date().toISOString(),base,results,limits:['Accès et lecture de la vidéo Drive à vérifier avec les droits du lecteur.','Installation PWA et hors connexion non testés.']},null,2));
  console.log(JSON.stringify({checks:results.length,failed:results.filter(r=>r.status==='ÉCHEC')},null,2));
  if(results.some(r=>r.status==='ÉCHEC'))process.exitCode=1;
 }
