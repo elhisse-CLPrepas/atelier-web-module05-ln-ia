@@ -19,4 +19,6 @@ Après transfert : ouvrir l’URL, vérifier JSON, laboratoire, installation, mo
 
 ## Limites
 
+Le socle et le laboratoire sont précachés. Les supports volumineux (PDF et présentation) sont mis en cache à leur consultation : les ouvrir une fois en ligne avant de compter sur leur accès hors connexion. Une page non consultée affiche le secours hors ligne.
+
 Le cache est isolé par URL de portée et révision du contenu. Les anciens caches historiques d’une autre application ne sont pas supprimés. Les observations de participants restent à recueillir ; la publication technique ne vaut pas validation pédagogique.
