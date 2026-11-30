@@ -1,0 +1,230 @@
+{
+  "date": "2026-11-30T19:57:56.636Z",
+  "base": "http://127.0.0.1:8091/",
+  "results": [
+    {
+      "name": "Chargement des séances",
+      "status": "RÉUSSI",
+      "observed": "4 séances attendues"
+    },
+    {
+      "name": "Ancre #main",
+      "status": "RÉUSSI",
+      "observed": "Aller au contenu"
+    },
+    {
+      "name": "Ancre #accueil",
+      "status": "RÉUSSI",
+      "observed": "Atelier LN-IAAtelier Web LN-IA · Module 05"
+    },
+    {
+      "name": "Ancre #parcours",
+      "status": "RÉUSSI",
+      "observed": "Parcours"
+    },
+    {
+      "name": "Ancre #projets",
+      "status": "RÉUSSI",
+      "observed": "Projets"
+    },
+    {
+      "name": "Ancre #prompts",
+      "status": "RÉUSSI",
+      "observed": "Prompts"
+    },
+    {
+      "name": "Ancre #ressources",
+      "status": "RÉUSSI",
+      "observed": "Ressources"
+    },
+    {
+      "name": "Ancre #laboratoire",
+      "status": "RÉUSSI",
+      "observed": "Laboratoire V2"
+    },
+    {
+      "name": "Ancre #progression",
+      "status": "RÉUSSI",
+      "observed": "Progression"
+    },
+    {
+      "name": "Ancre #affiches",
+      "status": "RÉUSSI",
+      "observed": "Préparer la séance S20 ↓"
+    },
+    {
+      "name": "Ancre #parcours",
+      "status": "RÉUSSI",
+      "observed": "Commencer le parcours"
+    },
+    {
+      "name": "Lien /assets/images/affiche-seance-19.png",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien /laboratoire-seance-19-v2/index.html",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien /assets/images/affiche-seance-20-versionnement.png",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien /seance-20.html",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien /laboratoire-seance-19-v2/index.html",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien /seance-20.html",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien /seance-20.html",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien /laboratoire-seance-19-v2/index.html",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien /laboratoire-seance-19-v2/preparation-pwa.html",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien /supports/seance-20/guide-concepts-web-pwa.pdf",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien /supports/seance-20/guide/index.html",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien /supports/seance-20/presentation/index.html",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien /seance-20.html",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien /laboratoire-seance-19-v2/index.html",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien /laboratoire-seance-19-v2/preparation-pwa.html",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Bouton replay : ouverture vers Drive",
+      "status": "RÉUSSI",
+      "observed": "Requête de navigation vers le fichier attendu ; accès distant distinct du bouton"
+    },
+    {
+      "name": "Lecture distante du replay",
+      "status": "NON TESTÉ",
+      "observed": "La lecture et les droits Drive doivent être vérifiés avec le compte du lecteur. URL du nouvel onglet : https://drive.google.com/file/d/1DqTOU05riYoKgsF-f4WqCF2jDXiymBn7/view?usp=sharing"
+    },
+    {
+      "name": "Filtre des prompts S19",
+      "status": "RÉUSSI",
+      "observed": "Prompts affichés après sélection"
+    },
+    {
+      "name": "Copie de prompt",
+      "status": "RÉUSSI",
+      "observed": "Presse-papiers non vide"
+    },
+    {
+      "name": "Progression conservée",
+      "status": "RÉUSSI",
+      "observed": "Rechargement dans un contexte de test isolé"
+    },
+    {
+      "name": "Réinitialiser la progression",
+      "status": "RÉUSSI",
+      "observed": "Confirmation acceptée dans le contexte de test"
+    },
+    {
+      "name": "Menu mobile et liaison Ressources",
+      "status": "RÉUSSI",
+      "observed": "Menu fermé après navigation"
+    },
+    {
+      "name": "Affichage mobile sans débordement",
+      "status": "RÉUSSI",
+      "observed": "Largeur 390 px"
+    },
+    {
+      "name": "Animation désactivée si demandée",
+      "status": "RÉUSSI",
+      "observed": "prefers-reduced-motion: reduce"
+    },
+    {
+      "name": "Bouton S20",
+      "status": "RÉUSSI",
+      "observed": "Navigation réelle vers S20"
+    },
+    {
+      "name": "Navigation S20 visible sur mobile",
+      "status": "RÉUSSI",
+      "observed": "Navigation de clôture"
+    },
+    {
+      "name": "Lien S20 /index.html",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien S20 /index.html",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien S20 /supports/seance-20/guide/index.html",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien S20 /supports/seance-20/presentation/index.html",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Lien S20 /preuve-20-paquet-deployable.md",
+      "status": "RÉUSSI",
+      "observed": "HTTP 200"
+    },
+    {
+      "name": "Laboratoire S19",
+      "status": "RÉUSSI",
+      "observed": "Ressources JSON affichées"
+    },
+    {
+      "name": "Console JavaScript",
+      "status": "RÉUSSI",
+      "observed": []
+    }
+  ],
+  "limits": [
+    "Accès et lecture de la vidéo Drive à vérifier avec les droits du lecteur.",
+    "Installation PWA, hors connexion et publication publique non testés."
+  ]
+}

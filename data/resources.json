@@ -2,6 +2,13 @@
   "schemaVersion": "2.0",
   "items": [
     {
+      "title": "Replay S19 · préparer S20",
+      "type": "Vidéo Google Drive",
+      "description": "Revoir la séance du 27 novembre 2026, reproduire les gestes et noter une observation avant les corrections S20. Connexion et accès Drive nécessaires.",
+      "href": "https://drive.google.com/file/d/1DqTOU05riYoKgsF-f4WqCF2jDXiymBn7/view?usp=sharing",
+      "external": true
+    },
+    {
       "title": "Laboratoire JSON S19 → S20",
       "type": "Application locale",
       "description": "Six ressources, sept scénarios, validation et DOM sûr.",
