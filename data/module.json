@@ -1,8 +1,8 @@
 {
   "schemaVersion": "2.0",
-  "publicName": "S20-M5 — Atelier LN-IA",
-  "shortName": "S20-M5",
-  "scope": "/app-module05/",
+  "publicName": "Atelier Web LN-IA — Module 05",
+  "shortName": "Atelier Web",
+  "scope": "./",
   "status": "seance-20-phase-finale-a-valider",
   "promise": "Du mini-site V1 à la PWA V2 : finaliser, tester, prouver et clôturer le Module 05 par une décision humaine.",
   "duration": "2 semaines",

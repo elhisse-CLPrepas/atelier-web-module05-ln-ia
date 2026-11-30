@@ -1,29 +1,37 @@
 {
-  "schemaVersion": "1.0",
+  "schemaVersion": "2.0",
   "items": [
     {
-      "id": "formation",
-      "title": "Atelier découverte du numérique",
-      "level": "Débutant",
-      "objective": "Présenter une formation et ses bénéfices avec des contenus fictifs.",
-      "audience": "Adultes débutants",
-      "pwaEvolution": "guide et checklist consultables hors connexion"
+      "id": "json",
+      "title": "Laboratoire JSON et DOM",
+      "level": "Pratique Module 05",
+      "objective": "Suivre URL → HTTP → JSON → validation → DOM sur les six ressources réelles.",
+      "audience": "Participants LN-IA",
+      "pwaEvolution": "Rendre le laboratoire consultable après une première visite."
     },
     {
-      "id": "portfolio",
-      "title": "Portfolio de compétences",
-      "level": "Débutant",
-      "objective": "Présenter des réalisations organisées par thème.",
-      "audience": "Professionnels et étudiants",
-      "pwaEvolution": "portfolio installable avec projets locaux"
+      "id": "etats",
+      "title": "Laboratoire des états",
+      "level": "Pratique Module 05",
+      "objective": "Comparer chargement, succès, vide et erreur avec les sept scénarios fournis.",
+      "audience": "Participants LN-IA",
+      "pwaEvolution": "Vérifier les retours d’état avec et sans connexion."
     },
     {
-      "id": "resources",
-      "title": "Ressources pour apprendre",
-      "level": "Intermédiaire",
-      "objective": "Classer des fiches, méthodes et prompts utiles.",
-      "audience": "Candidats du Challenge",
-      "pwaEvolution": "bibliothèque consultable après une première visite"
+      "id": "validation",
+      "title": "Validation et contenu sûr",
+      "level": "Pratique Module 05",
+      "objective": "Distinguer JSON invalide, mauvais schéma et texte dangereux rendu avec textContent.",
+      "audience": "Participants LN-IA",
+      "pwaEvolution": "Conserver le contrat de données dans le cache local."
+    },
+    {
+      "id": "flashcards",
+      "title": "Flashcards et accessibilité",
+      "level": "Pratique Module 05",
+      "objective": "Manipuler les questions et réponses au clavier puis observer la compréhension.",
+      "audience": "Participants LN-IA",
+      "pwaEvolution": "Retrouver les fiches dans une application installable."
     }
   ]
 }

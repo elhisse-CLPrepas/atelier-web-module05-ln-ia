@@ -1,45 +1,45 @@
 {
-  "schemaVersion": "1.0",
+  "schemaVersion": "2.0",
   "items": [
     {
-      "title": "Guide de suivi séance 18",
-      "type": "Guide public",
-      "description": "Guide V2 validé pour produire le mini-site V1.",
-      "href": "https://elhisse-clprepas.github.io/guide-suivi-seance-18/",
-      "external": true
-    },
-    {
-      "title": "Préparation PWA séance 19",
-      "type": "Support local",
-      "description": "Explication du manifeste, du service worker, du cache et de HTTPS. Intégration prévue après validation.",
-      "href": "",
+      "title": "Laboratoire JSON S19 → S20",
+      "type": "Application locale",
+      "description": "Six ressources, sept scénarios, validation et DOM sûr.",
+      "href": "./laboratoire-seance-19-v2/index.html",
       "external": false
     },
     {
-      "title": "Pack prompts séance 19",
-      "type": "Pack candidat",
-      "description": "Prompts 19-A à 19-F regroupés pour l’atelier du 3 août 2026.",
-      "href": "",
-      "external": false
-    },
-    {
-      "title": "Guide interactif — Séance 20",
+      "title": "Préparation PWA",
       "type": "Guide local",
-      "description": "Parcours guidé, prompts 20-A à 20-H, protocole de recette et évaluation finale.",
+      "description": "Manifeste, worker, cache, portée et HTTPS.",
+      "href": "./laboratoire-seance-19-v2/preparation-pwa.html",
+      "external": false
+    },
+    {
+      "title": "Guide des concepts Web et PWA",
+      "type": "PDF",
+      "description": "Comprendre les mécanismes pour pratiquer et résoudre les problèmes.",
+      "href": "./supports/seance-20/guide-concepts-web-pwa.pdf",
+      "external": false
+    },
+    {
+      "title": "Paquet de production S20",
+      "type": "Trois documents",
+      "description": "30 novembre 2026, 19 h 00 GMT : instructions, prompt maître, agent.",
       "href": "./supports/seance-20/guide/index.html",
       "external": false
     },
     {
-      "title": "Présentation — Séance 20",
-      "type": "Présentation locale",
-      "description": "Douze diapositives pour conduire la phase finale et la clôture du Module 05.",
+      "title": "Présentation S20",
+      "type": "22 diapositives",
+      "description": "De la lecture de V1 à la correction V2 et au relais Git/GitHub du Module 06.",
       "href": "./supports/seance-20/presentation/index.html",
       "external": false
     },
     {
-      "title": "Phase finale et clôture",
-      "type": "Validation Module 05",
-      "description": "Recette, preuves, décision humaine et préparation du déploiement.",
+      "title": "Livraison et bilan",
+      "type": "Méthode",
+      "description": "Recette technique, preuves réelles, décision humaine et publication distinctes.",
       "href": "./seance-20.html",
       "external": false
     }

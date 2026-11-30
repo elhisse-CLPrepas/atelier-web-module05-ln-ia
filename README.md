@@ -1,55 +1,10 @@
-# S20-M5 — Atelier LN-IA — Module 05
+# Atelier Web LN-IA — Module 05
 
-**Version :** V2.1 — **Statut :** PHASE FINALE — À VALIDER
-**Base :** V1 validée par le pilote humain le 7 août 2026
-**Objectif :** PWA statique déployable, à publier
+Application autonome du parcours S17–S20, distincte du support de projection S20. Identité Web, favicon code/versionnement et image OG propres. S20 : lundi 30 novembre 2026 à 19 h 00 GMT.
 
-**Base V2 :** validation humaine accordée par le pilote le 7 août 2026.
-**Clôture Module 05 :** décision humaine à consigner après la recette de séance 20.
-**Publication :** non effectuée.
+Lire [DEPLOIEMENT.md](DEPLOIEMENT.md) pour GitHub Pages et cPanel. Construire : `node tools/build.mjs`. Servir : `python -m http.server 8091 --directory dist`. La liste publique est explicite dans `deployment.json` ; les documents personnels et fichiers de travail sont exclus.
 
-## Progression intégrée
+L'application comprend le parcours, les ressources, le laboratoire JSON à sept scénarios, la progression locale et les supports S20 actuels (22 vues et paquet de trois documents). Les réponses de progression restent dans le navigateur. Le cache est isolé par portée et révision ; utiliser HTTPS ou localhost.
 
-- séances 17 et 18 : mini-site V1, HTML, CSS, JavaScript, responsive et interaction ;
-- séance 19 : version V2 avec JSON, `fetch()`, validation du schéma et gestion des erreurs ;
-- séance 20 : manifeste, icônes, service worker, cache `lnia-module05-v2`, hors connexion, recette et preuve.
+Historique : un premier commit conserve l'ancienne application avant séparation. Les commits suivants distinguent l'identité, les supports et la préparation des deux hébergements. Le rapport de livraison précise ce qui est effectivement publié ; les observations lecteur ne sont pas inventées.
 
-## Phase finale — Séance 20
-
-La page `seance-20.html` regroupe la mission finale, le protocole de recette, la preuve et les trois décisions possibles. Le guide interactif et la présentation sont embarqués dans `supports/seance-20/` afin que le produit reste autonome au déploiement.
-
-## Nouveauté V2
-
-Le dossier `laboratoire-seance-19-v2/` intègre la manipulation JSON de la séance 19 : succès, tableau vide, erreur 404, JSON invalide, réponse non-tableau, schéma invalide et lien dangereux.
-
-La démonstration PHP n’appartient pas au paquet statique déployable. Elle reste expliquée mais désactivée.
-
-## Lancement local
-
-Servir le dossier parent par HTTP puis ouvrir :
-
-```text
-http://localhost:8080/app-module-05/
-```
-
-Ne pas valider le mode hors connexion par double-clic `file://`.
-
-## Conditions avant statut PRÊT À DÉPLOYER
-
-- recette navigateur complétée ;
-- mobile, clavier et zoom contrôlés ;
-- manifeste et worker observés ;
-- hors connexion réellement testé ;
-- aucun secret ni donnée personnelle ;
-- preuve 20 complétée ;
-- décision humaine consignée.
-
-La prochaine étape est la recette humaine de clôture. Le déploiement, le commit et le push seront préparés seulement après la décision du pilote.
-
-Publication
-
-```text
-URL : https://clprepas.com/app-module05/
-DÉPLOIEMENT : à EXÉCUTER
-CONTRÔLE PUBLIC : PREPARATION  DE LA VERSION A EXÉCUTER
-```
