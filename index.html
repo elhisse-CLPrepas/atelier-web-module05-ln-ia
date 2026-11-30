@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Atelier LN-IA Module 05 : parcours, projets, prompts et progression locale."><meta name="theme-color" content="#071a2f">
+<title>S20-M5 — Atelier LN-IA</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icons/icon-192.png">
+<link rel="stylesheet" href="./css/tokens.css"><link rel="stylesheet" href="./css/styles.css"><link rel="stylesheet" href="./css/print.css" media="print">
+<script src="./js/data-loader.js?v=20260808-1" defer></script><script src="./js/ui.js?v=20260808-1" defer></script><script src="./js/progress.js?v=20260808-1" defer></script><script src="./js/app.js?v=20260808-1" defer></script><script src="./js/install.js?v=20260808-1" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Aller au contenu</a>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="#accueil"><img src="./assets/images/logo-ln-ia.png" alt="Logo LN-IA" width="52" height="52"><span><b>Atelier LN-IA</b><small>S20-M5 · Module 05</small></span></a><button id="menuBtn" class="menu-btn" type="button" aria-controls="nav" aria-expanded="false">Menu</button><nav id="nav" aria-label="Navigation principale"><a href="#parcours">Parcours</a><a href="#projets">Projets</a><a href="#prompts">Prompts</a><a href="#ressources">Ressources</a><a href="#laboratoire">Laboratoire V2</a><a href="#progression">Progression</a></nav></div></header>
+<main id="main">
+<section id="accueil" class="hero"><div class="container hero-grid"><div><p class="eyebrow">CHALLENGE 100 JOURS · MODULE 05</p><h1 id="moduleTitle">Atelier LN-IA — Module 05</h1><p id="moduleSubtitle" class="lead">Chargement du cadre pédagogique…</p><div class="hero-actions"><a class="button" href="#parcours">Commencer le parcours</a><button id="installBtn" class="button secondary" type="button" hidden>Installer l’application</button><span id="networkStatus" class="status-pill" role="status">En ligne</span></div></div><img src="./assets/images/affiche-module-05.png" alt="Affiche de présentation du Module 05" width="600" height="800"></div></section>
+<div class="container">
+<section class="notice" aria-label="État de la construction"><strong>Phase finale — Séance 20 :</strong> contenus de recette, validation et clôture intégrés. Décision humaine encore requise. Publication non effectuée.</section>
+<section id="parcours"><div class="section-head"><div><p class="kicker">Comprendre → Produire → Approfondir → Réaliser → Clôturer</p><h2>Parcours pédagogique</h2></div><p id="sessionsStatus" role="status">Chargement…</p></div><div id="sessionsGrid" class="grid cards"></div><p><a class="button" href="./seance-20.html">Ouvrir la phase finale et clôture</a></p></section>
+<section id="projets"><div class="section-head"><div><p class="kicker">Applications fictives</p><h2>Projets de départ</h2></div><p id="projectsStatus" role="status">Chargement…</p></div><div id="projectsGrid" class="grid cards"></div></section>
+<section id="prompts"><div class="section-head"><div><p class="kicker">Bibliothèque publique</p><h2>Prompts candidats</h2></div><label class="filter">Séance <select id="promptFilter"><option value="all">Toutes</option><option value="17">17</option><option value="18">18</option><option value="19">19</option><option value="20">20</option></select></label></div><p id="promptsStatus" role="status">Chargement…</p><div id="promptsList" class="prompt-list"></div></section>
+<section id="ressources"><div class="section-head"><div><p class="kicker">Sources validées</p><h2>Ressources publiques</h2></div><p id="resourcesStatus" role="status">Chargement…</p></div><div id="resourcesList" class="grid cards"></div></section>
+<section id="laboratoire"><div class="section-head"><div><p class="kicker">Séance 19 → Séance 20</p><h2>Laboratoire JSON de la version V2</h2></div></div><p>Observer la chaîne URL → requête HTTP → réponse → JSON → validation → DOM, puis provoquer sept scénarios contrôlés sans modifier les données sources.</p><div class="hero-actions"><a class="button" href="./laboratoire-seance-19-v2/index.html">Ouvrir le laboratoire V2</a><a class="button secondary" href="./laboratoire-seance-19-v2/preparation-pwa.html">Revoir la préparation PWA</a></div></section>
+<section id="progression"><div class="section-head"><div><p class="kicker">Stockage local uniquement</p><h2>Ma progression</h2></div><strong id="progressLabel">0 %</strong></div><div class="progress-track" aria-hidden="true"><span id="progressBar"></span></div><div id="checklist" class="checklist"></div><button id="resetProgress" class="button secondary" type="button">Réinitialiser avec confirmation</button></section>
+</div>
+</main>
+<footer><div class="container"><p><strong>LAB-NUMÉRIQUE-IA</strong> — L’IA propose. L’humain contrôle. Le livrable prouve.</p><p>S20-M5 · Version V2 en phase finale · validation humaine et publication sous <code>/app-module05/</code> à confirmer</p></div></footer>
+</body></html>

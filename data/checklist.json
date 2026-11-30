@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0",
+  "items": [
+    {
+      "id": "prepare",
+      "label": "Préparer mon dossier et protéger mes données"
+    },
+    {
+      "id": "s17",
+      "label": "Comprendre les fondations web — séance 17"
+    },
+    {
+      "id": "s18",
+      "label": "Produire et tester mon mini-site V1 — séance 18"
+    },
+    {
+      "id": "json",
+      "label": "Créer et valider le JSON — séance 19"
+    },
+    {
+      "id": "states",
+      "label": "Tester chargement, succès, vide et erreur"
+    },
+    {
+      "id": "pwa-understand",
+      "label": "Expliquer manifeste, service worker, cache et HTTPS"
+    },
+    {
+      "id": "docs",
+      "label": "Compléter README et preuve"
+    },
+    {
+      "id": "s20",
+      "label": "Exécuter la recette complète de la séance 20"
+    },
+    {
+      "id": "s20-supports",
+      "label": "Consulter le guide et la présentation de clôture"
+    },
+    {
+      "id": "s20-proof",
+      "label": "Compléter la preuve 20 sans inventer de résultat"
+    },
+    {
+      "id": "s20-decision",
+      "label": "Faire consigner la décision humaine : prêt, à corriger ou bloqué"
+    },
+    {
+      "id": "m5-close",
+      "label": "Clôturer le Module 05 et définir la prochaine étape"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "schemaVersion": "1.0",
+  "items": [
+    {
+      "id": "17-A",
+      "session": 17,
+      "title": "Expliquer les fondations",
+      "objective": "Distinguer les rôles du navigateur, du serveur, de HTML, CSS et JavaScript.",
+      "prompt": "Analyse mon explication des fondations web. Corrige sans produire de code. Distingue navigateur, serveur, HTML, CSS, JavaScript et DOM. Termine par les points que je dois reformuler.",
+      "publishable": true
+    },
+    {
+      "id": "17-B",
+      "session": 17,
+      "title": "Créer la preuve 17",
+      "objective": "Documenter uniquement la compréhension réellement acquise.",
+      "prompt": "À partir de mes réponses réelles, prépare preuve-17-fondations-web.md. N’invente aucun acquis ni test. Statut : À VALIDER.",
+      "publishable": true
+    },
+    {
+      "id": "18-A",
+      "session": 18,
+      "title": "Cadrer le mini-site",
+      "objective": "Confirmer public, besoin, contenus et interaction avant production.",
+      "prompt": "Contrôle le cadrage de mon mini-site V1 sans créer de fichier. Repère les informations manquantes, les données sensibles et la complexité inutile. Termine par : CADRAGE À CONFIRMER.",
+      "publishable": true
+    },
+    {
+      "id": "18-B",
+      "session": 18,
+      "title": "Créer le HTML",
+      "objective": "Créer une structure HTML sémantique après validation.",
+      "prompt": "Après validation du cadrage, crée uniquement index.html avec un seul h1, des sections utiles et des chemins relatifs. N’écrase aucun fichier. Rapport obligatoire.",
+      "publishable": true
+    },
+    {
+      "id": "18-C",
+      "session": 18,
+      "title": "Créer le CSS",
+      "objective": "Produire un style local, mobile-first et accessible.",
+      "prompt": "Lis index.html puis crée uniquement css/styles.css s’il n’existe pas. Prévois 320 px, focus visible, contraste et mouvement réduit. Ne modifie pas les autres fichiers.",
+      "publishable": true
+    },
+    {
+      "id": "18-D",
+      "session": 18,
+      "title": "Créer l’interaction",
+      "objective": "Ajouter une interaction JavaScript native et simple.",
+      "prompt": "Crée uniquement js/app.js pour l’interaction validée. Vérifie les éléments, les états ARIA et la console. Aucun réseau, JSON, API ou dépendance.",
+      "publishable": true
+    },
+    {
+      "id": "18-E",
+      "session": 18,
+      "title": "Auditer la V1",
+      "objective": "Auditer avant toute correction.",
+      "prompt": "Audite fichiers, chemins, HTML, CSS, JavaScript, responsive, clavier, console et données sensibles. Ne corrige rien. Demande une validation avant correction.",
+      "publishable": true
+    },
+    {
+      "id": "18-F",
+      "session": 18,
+      "title": "README et preuve 18",
+      "objective": "Documenter les fichiers et tests réels.",
+      "prompt": "Crée README.md et preuve-18-mini-site-v1.md seulement s’ils n’existent pas. N’invente aucun test. Aucune publication. Statut maximal : PRÊT POUR VALIDATION HUMAINE.",
+      "publishable": true
+    },
+    {
+      "id": "19-A",
+      "session": 19,
+      "title": "Choisir les données",
+      "objective": "Identifier les contenus répétitifs adaptés au JSON.",
+      "prompt": "Analyse la V1 sans la modifier. Propose trois objets maximum, leurs clés et types, uniquement avec des données fictives ou autorisées. Termine par : VALIDATION DU CHOIX DES DONNÉES REQUISE.",
+      "publishable": true
+    },
+    {
+      "id": "19-B",
+      "session": 19,
+      "title": "Construire le JSON",
+      "objective": "Créer et valider le fichier de données.",
+      "prompt": "Après validation, crée data/projets.json seulement s’il n’existe pas. Explique objet, tableau, clé et type. Valide la syntaxe et produis un rapport.",
+      "publishable": true
+    },
+    {
+      "id": "19-C",
+      "session": 19,
+      "title": "Intégrer fetch()",
+      "objective": "Charger le JSON depuis un serveur local.",
+      "prompt": "Propose d’abord le diff minimal pour charger ./data/projets.json avec fetch() et vérifier response.ok. Utilise textContent. Attends mon autorisation avant modification.",
+      "publishable": true
+    },
+    {
+      "id": "19-D",
+      "session": 19,
+      "title": "Gérer quatre états",
+      "objective": "Afficher chargement, succès, vide et erreur.",
+      "prompt": "Propose une gestion visible des quatre états. Après accord, sauvegarde les fichiers concernés, applique uniquement le diff accepté et documente les tests.",
+      "publishable": true
+    },
+    {
+      "id": "19-E",
+      "session": 19,
+      "title": "Auditer les données",
+      "objective": "Contrôler JSON, chargement, accessibilité et sécurité.",
+      "prompt": "Audite JSON, chemins, fetch(), response.ok, quatre états, console, clavier, responsive et données sensibles. Ne corrige rien avant validation.",
+      "publishable": true
+    },
+    {
+      "id": "19-F",
+      "session": 19,
+      "title": "README et preuve 19",
+      "objective": "Documenter les résultats sans les inventer.",
+      "prompt": "Crée README.md et preuve-19-json-pwa.md seulement s’ils n’existent pas. Documente serveur local, données, quatre états, tests réels et préparation PWA. Ne publie rien.",
+      "publishable": true
+    },
+    {
+      "id": "20-A",
+      "session": 20,
+      "title": "Diagnostiquer le paquet final",
+      "objective": "Contrôler l’état réel avant toute correction.",
+      "prompt": "Analyse le paquet PWA sans le modifier. Vérifie arborescence, chemins relatifs, manifeste, service worker, cache, contenus et données sensibles. Distingue réussi, échec et non testé. Termine par un rapport et les validations humaines nécessaires.",
+      "publishable": true
+    },
+    {
+      "id": "20-B",
+      "session": 20,
+      "title": "Exécuter la recette finale",
+      "objective": "Tester la PWA dans un ordre reproductible.",
+      "prompt": "Prépare puis exécute uniquement les contrôles autorisés : HTTP local, JSON, JavaScript, manifeste, ressources du cache et liens. N’invente aucun test navigateur. Consigne chaque résultat et chaque limite.",
+      "publishable": true
+    },
+    {
+      "id": "20-C",
+      "session": 20,
+      "title": "Constituer la preuve 20",
+      "objective": "Documenter les résultats réellement observés.",
+      "prompt": "Complète la preuve 20 à partir des seuls résultats fournis ou observés. Ne transforme jamais un contrôle statique en validation humaine. Classe les résultats : réussi, échec, non testé ou non applicable.",
+      "publishable": true
+    },
+    {
+      "id": "20-D",
+      "session": 20,
+      "title": "Préparer la décision de clôture",
+      "objective": "Présenter clairement la décision au pilote humain.",
+      "prompt": "Prépare une synthèse de clôture du Module 05 : acquis, livrables, tests, anomalies, risques, éléments à valider et prochaine étape. Propose PRÊT À DÉPLOYER, À CORRIGER ou BLOQUÉ sans décider à la place du pilote.",
+      "publishable": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0",
+  "items": [
+    {
+      "id": "formation",
+      "title": "Atelier découverte du numérique",
+      "level": "Débutant",
+      "objective": "Présenter une formation et ses bénéfices avec des contenus fictifs.",
+      "audience": "Adultes débutants",
+      "pwaEvolution": "guide et checklist consultables hors connexion"
+    },
+    {
+      "id": "portfolio",
+      "title": "Portfolio de compétences",
+      "level": "Débutant",
+      "objective": "Présenter des réalisations organisées par thème.",
+      "audience": "Professionnels et étudiants",
+      "pwaEvolution": "portfolio installable avec projets locaux"
+    },
+    {
+      "id": "resources",
+      "title": "Ressources pour apprendre",
+      "level": "Intermédiaire",
+      "objective": "Classer des fiches, méthodes et prompts utiles.",
+      "audience": "Candidats du Challenge",
+      "pwaEvolution": "bibliothèque consultable après une première visite"
+    }
+  ]
+}

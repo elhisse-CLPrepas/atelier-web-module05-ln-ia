@@ -1,0 +1,57 @@
+.version-flow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.4vw;
+  margin-top: 5vh;
+}
+
+.version-flow article {
+  padding: 2.5vh 1.4vw;
+  background: #fff;
+  border-top: 5px solid #b6c1cd;
+}
+
+.version-flow article.current {
+  border-color: var(--gold);
+  background: #fff6df;
+}
+
+.version-flow span {
+  color: var(--gold);
+  font-size: 3.2vh;
+  font-weight: 800;
+}
+
+.version-flow h3 {
+  margin: 1.2vh 0;
+  font-size: 2.4vh;
+}
+
+.version-flow p {
+  color: var(--muted);
+  font-size: 1.8vh;
+  line-height: 1.4;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.links a {
+  color: #fff;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .2em;
+}
+
+.links a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: .25rem;
+}
+
+@media (max-width: 850px) {
+  .version-flow {
+    grid-template-columns: 1fr 1fr;
+  }
+}

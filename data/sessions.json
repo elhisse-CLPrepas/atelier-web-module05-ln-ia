@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0",
+  "items": [
+    {
+      "number": 17,
+      "action": "COMPRENDRE",
+      "summary": "Comprendre navigateur, serveur, HTML, CSS, JavaScript, DOM, console et organisation des fichiers.",
+      "evidence": "preuve-17-fondations-web.md",
+      "publishable": true,
+      "status": "validee"
+    },
+    {
+      "number": 18,
+      "action": "PRATIQUER",
+      "summary": "Produire un mini-site V1 local, responsive, interactif, testé et documenté.",
+      "evidence": "preuve-18-mini-site-v1.md",
+      "publishable": true,
+      "status": "validee"
+    },
+    {
+      "number": 19,
+      "action": "APPROFONDIR",
+      "summary": "Séparer les données en JSON, charger avec fetch(), gérer quatre états et préparer la PWA.",
+      "evidence": "preuve-19-json-pwa.md",
+      "publishable": true,
+      "status": "validee"
+    },
+    {
+      "number": 20,
+      "action": "RÉALISER",
+      "summary": "Finaliser la PWA, exécuter la recette, constituer la preuve 20 et décider de la clôture du Module 05.",
+      "evidence": "preuve-20-paquet-deployable.md",
+      "publishable": true,
+      "status": "phase-finale-a-valider",
+      "href": "./seance-20.html",
+      "statusLabel": "PRÊT À VALIDER"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Présentation officielle — Séance 20 · Module 05 · LN-IA</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="enhancements.css">
+</head>
+<body>
+  <main class="deck" aria-label="Présentation séance 20">
+    <section class="slide title-slide active" data-title="Ouverture">
+      <img class="logo hero-logo" src="assets/logo-LN-IA.png" alt="Logo LN-IA">
+      <p class="eyebrow">CHALLENGE 100 JOURS · MODULE 05</p>
+      <h1>Séance 20<br>Produire, contrôler et prouver</h1>
+      <p class="lead">Atelier pratique de finalisation de la PWA</p>
+      <p class="meta">Séance 20 · Atelier LN-IA · Support à valider</p>
+    </section>
+
+    <section class="slide" data-title="Mission">
+      <header><p class="eyebrow">NOTRE MISSION</p><h2>Nous ne cherchons pas seulement une application qui s’affiche</h2></header>
+      <div class="statement">Nous voulons une PWA <strong>compréhensible</strong>, <strong>testée</strong>, <strong>documentée</strong> et <strong>présentable</strong>.</div>
+      <div class="rule"><span>01</span> Produire <span>02</span> Contrôler <span>03</span> Prouver</div>
+    </section>
+
+    <section class="slide" data-title="Progression">
+      <header><p class="eyebrow">RAPPEL DU PARCOURS</p><h2>Quatre séances construisent un seul livrable</h2></header>
+      <div class="timeline">
+        <article><b>17</b><h3>Comprendre</h3><p>HTML, CSS et structure d’une page.</p></article>
+        <article><b>18</b><h3>Produire</h3><p>Mini-site interactif et contrôlé.</p></article>
+        <article><b>19</b><h3>Approfondir</h3><p>Données JSON et préparation PWA.</p></article>
+        <article class="current"><b>20</b><h3>Réaliser</h3><p>Finalisation, recette et preuve.</p></article>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Du mini-site V1 à la PWA">
+      <header><p class="eyebrow">LE FIL CONDUCTEUR DU MODULE 05</p><h2>Chaque version conserve le travail précédent et ajoute une compétence</h2></header>
+      <div class="version-flow">
+        <article><span>S17</span><h3>Fondations du mini-site V1</h3><p>Structure HTML, mise en forme CSS, contenus validés, navigation et première lecture mobile.</p></article>
+        <article><span>S18</span><h3>Production du mini-site V1</h3><p>Interaction JavaScript utile, contrôle du contenu, accessibilité de base et livrable démontrable.</p></article>
+        <article><span>S19</span><h3>Évolution vers la version V2</h3><p>Données JSON séparées, chargement avec <code>fetch()</code>, états succès, vide et erreur, préparation conceptuelle de la PWA.</p></article>
+        <article class="current"><span>S20</span><h3>Génération de la PWA</h3><p>Manifeste, icônes, service worker, cache, page hors connexion, recette et preuve 20.</p></article>
+      </div>
+      <p class="callout links"><a href="../../../seance-20.html">Phase finale du Module 05</a><a href="../guide/index.html">Ouvrir le guide interactif S20-M5</a><a href="../../../index.html">Tester la PWA V2</a><a href="https://clprepas.com/atelier-seance-19/">Revoir la séance 19</a></p>
+    </section>
+
+    <section class="slide" data-title="Candidats">
+      <header><p class="eyebrow">ATELIERS DES CANDIDATS</p><h2>Chaque démonstration doit produire un apprentissage collectif</h2></header>
+      <div class="two-columns">
+        <article><span class="number">1</span><h3>Candidat 1</h3><p>Besoin → solution → démonstration → difficulté → prochaine amélioration.</p></article>
+        <article><span class="number">2</span><h3>Candidat 2</h3><p>Besoin → solution → démonstration → difficulté → prochaine amélioration.</p></article>
+      </div>
+      <p class="callout">Le groupe observe, pose une question utile et propose une amélioration réaliste.</p>
+    </section>
+
+    <section class="slide" data-title="Architecture PWA">
+      <header><p class="eyebrow">ARCHITECTURE</p><h2>Six composants rendent la PWA contrôlable</h2></header>
+      <div class="components">
+        <article><b>01</b><h3>Interface</h3><p>HTML et CSS</p></article>
+        <article><b>02</b><h3>Données</h3><p>JSON local</p></article>
+        <article><b>03</b><h3>Manifeste</h3><p>Identité et lancement</p></article>
+        <article><b>04</b><h3>Icônes</h3><p>192, 512, maskable</p></article>
+        <article><b>05</b><h3>Service worker</h3><p>Interception et cache</p></article>
+        <article><b>06</b><h3>Mode hors ligne</h3><p>Continuité et page de repli</p></article>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Manifeste et worker">
+      <header><p class="eyebrow">COMPRENDRE LES RÔLES</p><h2>Le manifeste décrit ; le service worker agit</h2></header>
+      <div class="two-columns contrast">
+        <article><h3>manifest.webmanifest</h3><ul><li>nom et nom court ;</li><li>URL de départ et scope ;</li><li>couleurs et affichage ;</li><li>icônes d’installation.</li></ul></article>
+        <article><h3>service-worker.js</h3><ul><li>prépare le cache ;</li><li>intercepte les requêtes ;</li><li>sert les ressources disponibles ;</li><li>nettoie les anciennes versions.</li></ul></article>
+      </div>
+      <p class="callout gold">Un composant présent n’est pas encore un composant testé.</p>
+    </section>
+
+    <section class="slide" data-title="Recette">
+      <header><p class="eyebrow">RECETTE LOCALE</p><h2>Tester dans un ordre qui produit des preuves</h2></header>
+      <ol class="steps">
+        <li><b>Servir</b><span>Ouvrir le dossier parent par HTTP.</span></li>
+        <li><b>Charger</b><span>Visiter une première fois en ligne.</span></li>
+        <li><b>Inspecter</b><span>Contrôler manifeste, icônes, worker et scope.</span></li>
+        <li><b>Déconnecter</b><span>Recharger et ouvrir une navigation inconnue.</span></li>
+        <li><b>Consigner</b><span>Noter résultat, erreur, correction et preuve.</span></li>
+      </ol>
+    </section>
+
+    <section class="slide" data-title="État réel">
+      <header><p class="eyebrow">ÉTAT DU PROJET AU 7 AOÛT 2026</p><h2>La construction est avancée ; la validation dépend encore des tests</h2></header>
+      <div class="status-grid">
+        <article class="done"><h3>Socle démonstrateur déjà produit</h3><p>Mini-site V1, données JSON V2, manifeste, service worker, page hors connexion, icônes, installation, état réseau et documentation.</p></article>
+        <article class="todo"><h3>À observer aujourd’hui</h3><p>Mobile, clavier, zoom, enregistrement du worker, cache, hors connexion, installation et mise à jour.</p></article>
+      </div>
+      <p class="callout">Statut actuel : <strong>À VALIDER</strong> — aucun déploiement automatique.</p>
+    </section>
+
+    <section class="slide" data-title="Contrôle">
+      <header><p class="eyebrow">POINT DE CONTRÔLE</p><h2>Une recette honnête accepte aussi l’échec et le non-testé</h2></header>
+      <div class="decision-row">
+        <article><span>✓</span><h3>Réussi</h3><p>Résultat observé et preuve conservée.</p></article>
+        <article><span>!</span><h3>Échec</h3><p>Anomalie décrite sans la masquer.</p></article>
+        <article><span>?</span><h3>Non testé</h3><p>Contrôle encore à exécuter.</p></article>
+        <article><span>—</span><h3>Non applicable</h3><p>Justification explicite.</p></article>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Preuve 20">
+      <header><p class="eyebrow">LE LIVRABLE PROUVE</p><h2>La preuve 20 raconte ce qui a réellement été fait</h2></header>
+      <div class="proof-list">
+        <p><b>1.</b> Objectif et état initial</p><p><b>2.</b> Fichiers concernés</p>
+        <p><b>3.</b> Tests exécutés</p><p><b>4.</b> Résultats observés</p>
+        <p><b>5.</b> Erreurs et corrections</p><p><b>6.</b> Contrôle de sécurité</p>
+        <p><b>7.</b> Limites restantes</p><p><b>8.</b> Décision humaine</p>
+      </div>
+    </section>
+
+    <section class="slide closing" data-title="Décision">
+      <img class="logo" src="assets/logo-LN-IA.png" alt="Logo LN-IA">
+      <p class="eyebrow">DÉCISION DE FIN DE SÉANCE</p>
+      <h2>Prêt, à corriger ou bloqué ?</h2>
+      <p class="lead">Le candidat explique. Le groupe observe.<br>Le formateur contrôle. Le pilote humain valide.</p>
+      <div class="signature">L’IA propose · L’humain contrôle · Le livrable prouve</div>
+    </section>
+  </main>
+  <nav class="controls" aria-label="Navigation du diaporama">
+    <button id="prev" type="button" aria-label="Diapositive précédente">←</button>
+    <span id="counter">1 / 12</span>
+    <button id="next" type="button" aria-label="Diapositive suivante">→</button>
+    <button id="full" type="button" aria-label="Plein écran">⛶</button>
+  </nav>
+  <script src="presentation.js"></script>
+</body>
+</html>

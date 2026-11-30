@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0",
+  "items": [
+    {
+      "title": "Guide de suivi séance 18",
+      "type": "Guide public",
+      "description": "Guide V2 validé pour produire le mini-site V1.",
+      "href": "https://elhisse-clprepas.github.io/guide-suivi-seance-18/",
+      "external": true
+    },
+    {
+      "title": "Préparation PWA séance 19",
+      "type": "Support local",
+      "description": "Explication du manifeste, du service worker, du cache et de HTTPS. Intégration prévue après validation.",
+      "href": "",
+      "external": false
+    },
+    {
+      "title": "Pack prompts séance 19",
+      "type": "Pack candidat",
+      "description": "Prompts 19-A à 19-F regroupés pour l’atelier du 3 août 2026.",
+      "href": "",
+      "external": false
+    },
+    {
+      "title": "Guide interactif — Séance 20",
+      "type": "Guide local",
+      "description": "Parcours guidé, prompts 20-A à 20-H, protocole de recette et évaluation finale.",
+      "href": "./supports/seance-20/guide/index.html",
+      "external": false
+    },
+    {
+      "title": "Présentation — Séance 20",
+      "type": "Présentation locale",
+      "description": "Douze diapositives pour conduire la phase finale et la clôture du Module 05.",
+      "href": "./supports/seance-20/presentation/index.html",
+      "external": false
+    },
+    {
+      "title": "Phase finale et clôture",
+      "type": "Validation Module 05",
+      "description": "Recette, preuves, décision humaine et préparation du déploiement.",
+      "href": "./seance-20.html",
+      "external": false
+    }
+  ]
+}
